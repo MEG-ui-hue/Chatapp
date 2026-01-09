@@ -1,0 +1,292 @@
+#wrapper{
+    max-width: 1000px;
+    min-height: 500px;
+    display: flex;
+    margin: auto;
+    color: white;
+    font-size: 13px;
+    border: 2px solid #ccc;
+    border-color: #10223a;
+    border-radius: 3px;
+
+    
+}
+
+#left_pannel {
+min-height: 500px;
+background-color: rgb(20, 15, 59);
+flex: 1;
+text-align: center;
+
+}
+#profile_image{
+    width: 90px;
+    height: 90px;
+    border: solid thin white;
+    border-radius: 50%;
+    margin: 10px;
+    background: #dfdfdf;
+}
+
+
+
+
+#left_pannel label img{
+   float: right;
+   width: 25px;
+}
+#left_pannel label{
+    width: 92%;
+    height: 20px;
+    display: block;
+    background-color:#383e48 ;
+    border-bottom: solid thin #ffffff55;
+    cursor: pointer;
+    padding: 7px;
+    transition: all 1s ease;
+    
+}
+#left_pannel label:hover{
+    background-color:#848991 ;
+    
+}
+
+
+#right_pannel {
+min-height: 500px;
+flex: 4;
+}
+
+#header {
+    background-color: rgb(202, 14, 171);
+    height: 90px;
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Rockybilly';
+    margin-bottom: 3px;
+   
+}
+
+#header img {
+    background-color: rgb(202, 14, 171);
+    height: 70px;
+    font-size: 20px;
+    object-fit: contain;
+}
+#inner_left_pannel {
+    background-color: #212327;
+    flex: 1;
+    min-height: 430px ;
+    text-align: center;
+    
+}
+#inner_right_pannel{
+    background-color: #dfdfdf;
+    flex: 8;
+    min-height: 430px;
+    transition: all 2s ease;
+    
+    
+}
+
+#radio_contacts:checked ~ #inner_right_pannel{
+  
+    flex: 0;
+    
+}
+
+#radio_settings:checked ~ #inner_right_pannel{
+  
+    flex: 0;
+    
+}
+
+
+
+#contact{
+width: 150px;
+height: 170px;
+margin: 10px;
+display: inline-block;
+vertical-align: top;
+overflow: hidden;
+}
+
+#contact img{
+    width: 70%;
+    border-radius: 80%;
+}
+
+
+
+    
+
+
+@font-face{
+    font-family: 'Rockybilly';
+    src: url(Rockybilly.ttf);
+}
+
+
+
+.form-group{
+ background: white;
+ padding: 20px 30px;
+ border-radius: 12px;
+ box-shadow: 0 10px 25px rgb(0, 0, 0, 1);
+ text-align: center;
+ width: 20%;
+ margin-left: 36%;
+ 
+
+}
+
+.form-group input{
+    width: 80%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 10px;
+    position: relative;
+    border-color: #5e062d;
+    box-shadow: 0 0 3px rgb(102, 126, 234, 0, 1);
+    
+    
+    
+}
+
+.manipulate{
+    display: none;
+}
+
+#first{
+    width: 95%;
+    height: 60px;
+    display: block;
+    background-color:#383e48 ;
+    border-bottom: solid thin #ffffff55;
+    cursor: pointer;
+    padding: 7px;
+    transition: all 1s ease;
+    font-size: 40px;
+}
+
+#first img{
+   float: left;
+   width: 25px;
+   height: 30px;
+   border-radius: 50%;
+   margin: 10px;
+}
+
+#first :hover{
+    background-color:#848991 ;
+}
+#second{
+    width: 95%;
+    height: 60px;
+    display: block;
+    background-color:#383e48 ;
+    border-bottom: solid thin #ffffff55;
+    cursor: pointer;
+    padding: 7px;
+    transition: all 1s ease;
+    font-size: 40px;
+}
+
+
+#second img{
+   float: left;
+   width: 25px;
+   height: 30px;
+   border-radius: 50%;
+   margin: 10px;
+}
+
+#second :hover{
+    background-color:#848991 ;
+}
+
+#third{
+    width: 95%;
+    height: 60px;
+    display: block;
+    background-color:#383e48 ;
+    border-bottom: solid thin #ffffff55;
+    cursor: pointer;
+    padding: 7px;
+    transition: all 1s ease;
+    font-size: 40px;
+}
+
+#third :hover{
+    background-color:#848991 ;
+}
+
+
+#third img{
+   float: left;
+   width: 25px;
+   height: 30px;
+   border-radius: 50%;
+   margin: 10px;
+}
+
+#third :hover{
+    background-color:#848991 ;
+}
+#chatting{
+    display: block;
+}
+
+
+.chat-log {
+  height: 350px;
+  overflow-y: auto;
+  padding: 10px;
+  margin-bottom: 70px;
+}
+
+#message-input {
+  width: 60%;
+  height: 30px;
+  padding: 10px;
+  margin-left: 10%;
+  border: 1px solid #ccc;
+}
+
+#send-btn {
+  width: 11%;
+  height: 30px;
+  background-color: #af4c96;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 90%;
+}
+
+#send-btn:hover {
+  background-color: #3e8e41;
+
+}
+
+
+#message-input{
+    size: 70px;
+
+}
+
+
+
+.message-input {
+  background-color: #DCF8C6;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 70px;
+  margin-bottom: 10px;
+}
+
+
+
+
+

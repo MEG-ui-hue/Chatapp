@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticle</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="wrapper">
+       <div id="left_pannel">
+        <div style="padding: 10px;">
+
+          
+       
+            <img id=profile_image src="images/Profile.png" alt="Meg" /><br><br>
+            <label style="border-radius: 5px;  width: 150px; height: 12px; display: inline;" for="input-file">Update Profile</label>
+            <input style="display: none;" type="file" accept="image/jpeg, image/png, image/jpg" id="input-file">
+            <h1 style="font-weight: 500; color: aqua;" >username</h1>
+            <p>@email</p>
+            <br>
+            <br>
+          
+
+            <div>
+                <label id="label_chat" for="radio_chat" onclick="toggleManipulate('chatting', 'chatting', 'set')">Chat <img src="Icons/chat.png" alt=""></label>
+                <label id="label_contacts"for="radio_contacts" onclick="toggleManipulate('contacting', 'set', 'chatting' )">Contacts <img src="Icons/contact.jpg" alt=""></label>
+                <label id="label_settings" for="radio_settings" onclick="toggleManipulate('set','chatting', 'contacting')">Settings <img src="Icons/settings.png" alt=""></label>
+           </div>
+        </div>
+         
+        <input onclick="window.location.href='index.html';"type="button" value="logout">
+
+      
+         </div>
+
+<div id="right_pannel">
+        
+          <div id="header">Ticle<img id="fea" src="1tt.png" alt=""></div>
+
+          <div id="container" style="display: flex;">
+
+
+<div id="inner_left_pannel">
+
+     <div id="chatting" class="manipulate">
+    
+          <div id="first" class="manipulate"><img src="Images/Isaac.jpeg" alt=""> Isaac</div>
+                
+          <div id="second" class="manipulate"><img src="Images/Lizzy.jpg" alt="">Lizzy</div>
+                
+          <div id="third" class="manipulate"><img src="Images/Rose.jpg" alt="">Rose</div>
+    </div>
+           
+
+     <div id="contacting" class="manipulate">
+
+        
+        <input type="text" id="phone" placeholder="Search" /><br>
+                <div style="text-align: center;">
+                    <div id="contact">
+                        <img src="Images/Lizzy.jpg">
+                        <br>Lizzy
+                    </div>
+
+                    <div id="contact">
+                        <img src="Images/Isaac.jpeg">
+                        <br>Isaac
+                    </div>
+
+                    <div id="contact">
+                        <img src="Images/Rose.jpg">
+                        <br>Rose
+                    </div>
+              </div>  
+                    
+     </div>     
+
+     <div id="set" class="manipulate">
+
+         <form id="myForm">
+            
+            <img id=profile_image src="images/Profile.png" alt="Meg" /><br>
+           
+            <div class="form-group">
+                
+                <br>   <input type="tel" id="phone" placeholder="Phone number" required/>
+                <br>  <input type=" email" id="email" placeholder="email"required/>
+                <br>   <input type="password" id="password" placeholder="password" required/>
+                <br> <input type=" text"  id="username" placeholder="Username" required/>
+        
+            <br>
+                  <button type="submit">Accept Changes</button> 
+      
+           </div>
+     </form>
+    </div>
+        
+</div>
+              
+
+    </div>
+
+                    
+</div>
+                    <input type="radio" id="radio_chat" name="radio" style="display: none;">
+                    <input type="radio" id="radio_contacts" name="radio" style="display: none;">
+                    <input type="radio" id="radio_settings" name="radio" stye="display: none;">
+                
+<div id="inner_right_pannel">
+    
+<div class="chat-log"></div>
+                <input type="text"   id="message-input" placeholder="Type a message....">
+                <button id="send-btn">Send</button>
+
+               
+          </div>
+
+</div>
+
+       
+       <!--Eric's script on profile image-->
+<script>
+    let profile_image = document.getElementById("profile_image");
+    let inputFile = document.getElementById("input-file");
+
+    inputFile.onchange = function(){
+        profile_image.src = URL.createObjectURL(inputFile.files[0]);
+    }
+
+</script>
+
+     <script>
+
+        window.onload = function(){
+            var tel =localStorage.getItem('phone number')
+            var email =localStorage.getItem('email')
+            var password =localStorage.getItem('password')
+            var username =localStorage.getItem('username')
+
+        };
+     </script>
+
+
+       
+<!--Eric's script on hiding and showing label-->
+
+
+    <script>
+
+        function toggleManipulate(showId, hideId){
+            var showElement = document.getElementById(showId);
+            var hideElement = document.getElementById(hideId);
+
+            if(hideElement) {
+                hideElement.style.display = 'none';
+
+            }
+
+            if(showElement) {
+                showElement.style.display = 'block';
+
+        }
+    }
+       </script>
+
+       
+    </div>
+
+
+    
+<!--Eric's script on chat area(message sent format)-->
+
+
+
+<script>
+        const chatLog = document.querySelector('.chat-log');
+        const messageInput = document.getElementById('message-input');
+        const sendBtn = document.getElementById('send-btn');
+
+         sendBtn.addEventListener('click', sendMessage);
+
+        function sendMessage() {
+  const message = messageInput.value.trim();
+  if (message !== '') {
+    const messageElement = document.createElement('p');
+    messageElement.textContent = message;
+    messageElement.style.backgroundColor = '#af4c96'; 
+    messageElement.style.padding = '10px'; 
+    messageElement.style.borderRadius = '10px'; 
+    messageElement.style.fontSize = '20px'; 
+    messageElement.style.marginBottom = '10px';
+    chatLog.appendChild(messageElement);
+    messageInput.value = '';
+    chatLog.scrollTop = chatLog.scrollHeight;
+  }
+}
+
+messageInput.addEventListener('keypress', (e) => {
+  if (e.key === 'Enter') {
+    sendMessage();
+  }
+});
+
+    </script>
+
+    
+</body>
+</html>
